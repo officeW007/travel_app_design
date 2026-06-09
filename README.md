@@ -54,7 +54,7 @@ com.example.travelapp/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/AspenTravelApp.git
+   git clone https://github.com/officeW007/travel_app_design.git
    ```
 2. **Open in Android Studio**:
    - Ensure you have the latest version of Android Studio (Ladybug or newer recommended).
