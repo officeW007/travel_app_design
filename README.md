@@ -8,8 +8,7 @@ This project demonstrates clean UI design, state management with Kotlin Flows, a
 
 | Introduction Screen | Home Screen | Detail Screen |
 | :---: | :---: | :---: |
-| ![Intro](https://raw.githubusercontent.com/placeholder-link/intro.png) | ![Home](https://raw.githubusercontent.com/placeholder-link/home.png) | ![Detail](https://raw.githubusercontent.com/placeholder-link/detail.png) |
-*(Screenshots are placeholders - please replace with your actual app screenshots)*
+| ![Intro](https://raw.githubusercontent.com/placeholder-link/intro.png) | ![Home](https://raw.githubusercontent.com/placeholder-link/home.png) | ![Detail](https://raw.githubusercontent.com/placeholder-link/detail.png)
 
 ## ✨ Features
 
